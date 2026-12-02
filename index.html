@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Decimal Draft 6.0.2 • Franchise Mode</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Decimal Draft 6.0 • Franchise Mode</title>
 <style>
 :root{--navy:#11263a;--muted:#617287;--line:#dce4e9;--paper:#fff;--bg:#eff3f3;--green:#166b45;--lime:#d9f388;--orange:#b54a21}*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.45 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--navy)}button,input,select{font:inherit}button{cursor:pointer;touch-action:manipulation}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #438de8;outline-offset:3px}header{background:var(--navy);color:white;padding:17px 24px}header .inner{max-width:1060px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:900;letter-spacing:.05em;font-size:21px}.brand small{display:block;font-size:10px;letter-spacing:.18em;color:var(--lime);font-weight:700}.headerbtn{background:transparent;border:1px solid #81919d;color:#fff;padding:8px 12px;border-radius:8px;font-size:13px}main{max-width:1060px;margin:22px auto 40px;padding:0 16px}.card{min-width:0;background:white;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 3px 8px #193c3910}.eyebrow{font-size:12px;font-weight:850;letter-spacing:.14em;color:var(--green);text-transform:uppercase}h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,5vw,46px);line-height:1.08;letter-spacing:-.035em;margin:9px 0 12px}h2{font-size:26px;line-height:1.2;letter-spacing:-.025em;margin:6px 0 10px}h3{font-size:18px}p{margin:6px 0;color:var(--muted)}.primary,.secondary{border:0;border-radius:10px;padding:13px 18px;font-weight:800;min-height:46px}.primary{background:var(--green);color:white}.secondary{background:#e9eef1;color:var(--navy)}.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.wide{width:100%}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}.heroart{background:#173b31;color:white;border-radius:14px;padding:24px;min-height:250px;display:grid;align-content:center;gap:16px}.heroart .big{font-size:38px;font-weight:900;line-height:1.05;color:var(--lime)}.heroart p{color:#d6e7dd}.rules{display:grid;gap:8px;margin:18px 0}.rules div{display:flex;align-items:center;gap:10px}.num{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:8px;background:#e5eee7;color:var(--green);font-weight:900;flex:none}.settings{margin-top:20px;border-top:1px solid var(--line);padding-top:15px}.settings label{display:block;font-size:13px;font-weight:750;margin-bottom:5px}.settings select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--navy)}.hud{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}.stat{background:white;border:1px solid var(--line);border-radius:12px;padding:12px 15px}.stat small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;font-weight:800;letter-spacing:.07em}.stat strong{font-size:25px;font-variant-numeric:tabular-nums}.timer.low{color:#b23124}.progress{height:5px;background:#dce4e9;border-radius:5px;margin-bottom:16px;overflow:hidden}.progress div{height:100%;background:var(--green);transition:width .25s}.workgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:16px;align-items:start}.problem{position:sticky;top:12px}.math{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:clamp(32px,5vw,48px);line-height:1.16;font-weight:750;text-align:right;width:max-content;max-width:100%;margin:20px auto 12px;white-space:pre}.math .bottom{border-bottom:3px solid var(--navy);padding-bottom:6px}.whole{background:#f0f4f1;border-radius:12px;padding:14px;text-align:center;margin:18px 0}.whole strong{font-size:28px;font-family:ui-monospace,monospace;display:block}.paperhint{font-size:14px}.step{border:1px solid var(--line);border-radius:11px;padding:13px 14px;margin:9px 0}.step.active{border:2px solid var(--green);padding:12px 13px}.step.done{background:#f0f7f1;border-color:#c8decf}.step.locked{background:#f7f8f9;color:#738093}.stephead{display:flex;gap:8px;align-items:center;justify-content:space-between;font-weight:800}.stephead .label{flex:1;min-width:0}.stephead .tag{font-size:12px;white-space:nowrap;color:var(--muted)}.tag.correct{color:var(--green)}.tag.fix{color:#946016}.step p{font-size:14px;margin:5px 0}.answerrow{display:flex;gap:8px;margin-top:9px}.answerrow input{min-width:0;width:0;flex:1;padding:10px 12px;border:1px solid #a9b8c1;border-radius:8px;font-size:20px;font-weight:700;color:var(--navy);background:white}.answerrow button{padding:9px 15px}.feedback{font-size:14px!important;font-weight:650;color:#a33322!important;margin-top:8px!important}.feedback.good{color:var(--green)!important}.solved{font-size:21px;font-weight:800;font-family:ui-monospace,monospace;margin-top:6px}.stepnote{font-size:12px;color:var(--muted)}.roundfoot{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:14px;font-size:13px;color:var(--muted)}.roster{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.player{border:1px solid var(--line);border-radius:13px;padding:14px;text-align:center;background:#f8faf9;display:grid;gap:9px}.jersey{width:70px;height:63px;margin:auto;position:relative;display:grid;place-items:center;background:#17694b;color:#fff;clip-path:polygon(31% 0,42% 8%,58% 8%,69% 0,100% 23%,86% 48%,73% 38%,73% 100%,27% 100%,27% 38%,14% 48%,0 23%);font-size:24px;font-weight:900;padding-top:8px}.player .rating{font-size:28px;font-weight:900;line-height:1}.player small{font-size:12px;font-weight:800;color:var(--muted)}.player button{font-size:13px;padding:9px 6px;min-height:42px}.bank{background:#e8f3d0;border-radius:10px;padding:14px;font-weight:800;display:flex;justify-content:space-between;gap:10px;align-items:center}.bank strong{font-size:25px}.tier{font-size:12px;font-weight:800;color:var(--green);min-height:18px}.matchhead{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;text-align:center;margin:14px 0}.teamname{font-size:13px;font-weight:850;letter-spacing:.08em}.score{font-size:clamp(40px,7vw,65px);line-height:1.05;font-weight:900;font-variant-numeric:tabular-nums}.teamsub{color:var(--muted);font-size:13px;font-weight:700}.matchmid{font-size:12px;font-weight:900;color:var(--muted);text-transform:uppercase}.fieldwrap{border-radius:12px;overflow:hidden;background:#226340}.fieldwrap svg{display:block;width:100%;height:auto}.playline{min-height:55px;display:grid;place-items:center;text-align:center;background:#edf2ee;border-radius:10px;margin-top:12px;padding:12px;font-weight:800;font-size:18px}.drive{font-size:13px;text-align:center;color:var(--muted);margin-top:8px}.history{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.history span{background:#edf1f3;border-radius:6px;font-size:12px;padding:6px 9px;font-weight:750}.result{text-align:center;padding:18px 0}.result .trophy{font-size:56px}.result h2{font-size:32px}.resultstats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.resultstats .stat{background:#f4f7f5}.small{font-size:13px}.summary{margin:15px 0;display:grid;gap:9px}.summaryrow{display:flex;justify-content:space-between;gap:10px;padding:12px;background:#f1f4f4;border-radius:8px}.summaryrow span:last-child{font-weight:800}.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:730px){main{margin-top:12px}.card{padding:17px}.hero,.workgrid{grid-template-columns:minmax(0,1fr)}.problem{position:static}.heroart{min-height:150px}.hud{gap:6px;grid-template-columns:repeat(4,minmax(0,1fr))}.stat{padding:9px}.stat strong{font-size:21px}.stat small{font-size:10px}.roster{grid-template-columns:1fr 1fr}.math{margin:10px auto}.whole{margin:10px 0}.problem .paperhint{margin:0}.matchhead{gap:5px}.brand{font-size:17px}.headerbtn{font-size:12px;padding:7px 8px}.answerrow button{padding:8px 12px}.roundfoot{flex-wrap:wrap}.resultstats{gap:6px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
@@ -179,8 +179,6 @@
 .dd-math-link strong { display: block; }
 .dd-recap-actions { justify-content: space-between; }
 .dd-box { background: white; border: 1px solid var(--dd-line); border-radius: 12px; padding: 13px 16px; }
-.dd-box-note { color: #42564e; font-size: .92rem; }
-.dd-box-note strong { color: #244734; }
 .dd-box dl { display: grid; gap: 7px; margin: 10px 0 0; }
 .dd-box dl > div { display: grid; grid-template-columns: minmax(145px, .52fr) 1fr; align-items: start; gap: 6px 10px; border-top: 1px solid var(--dd-line); padding: 8px 0 0; }
 .dd-box dt { font-weight: 850; }
@@ -215,24 +213,6 @@
 
 .coach-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.coach-card{background:white;color:#172d28;border:2px solid #c8dcd0;border-radius:12px;padding:10px;display:grid;text-align:left;gap:5px;min-width:0}.coach-card svg{width:100%;max-height:130px}.coach-card strong{font-size:1.1rem}.coach-card span,.coach-card small{font-size:.85rem;color:#43574e}.coach-card:hover,.coach-card:focus-visible{border-color:#166b45;background:#edf7ef}.week-strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:12px 0}.week-tile{background:#edf3ef;border:1px solid #dae5dc;display:grid;text-align:center;border-radius:8px;padding:8px 3px;overflow-wrap:anywhere}.week-tile.current{outline:2px solid #39885e}.week-tile small{font-size:.68rem}.week-tile strong{font-size:1.15rem}.award-strip{display:flex;gap:7px;flex-wrap:wrap}.award-strip span{padding:7px 10px;border-radius:8px;background:#e5f0d5;color:#284b29;font-weight:750;font-size:.85rem}.franchise-summary{margin-top:12px}.coach-screen #recommended{justify-self:start;min-height:46px}@media(max-width:500px){.coach-grid{gap:6px}.coach-card{padding:6px}.coach-card svg{max-height:90px}.week-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .dd-player { grid-template-rows: auto auto auto 1fr auto auto; }
-.dd-player-log { min-width: 0; border-top: 1px solid #d8e4dd; }
-.dd-player-log > summary {
-  min-height: 44px;
-  padding: 11px 4px;
-  color: #17563c;
-  font-weight: 780;
-  cursor: pointer;
-  touch-action: manipulation;
-}
-.dd-player-log > summary:focus-visible { outline: 3px solid #438de8; outline-offset: 2px; }
-.dd-player-log ol { display: grid; gap: 7px; list-style: none; padding: 0; margin: 0; }
-.dd-player-log li { padding: 8px; border-radius: 7px; background: #f0f6f1; overflow-wrap: anywhere; }
-.dd-log-week { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 8px; color: #284c3c; }
-.dd-log-week strong { color: #183b2d; }
-.dd-log-stat { margin: 2px 0; font-size: .87rem; }
-.dd-log-points { display: block; font-size: .8rem; color: #435e52; }
-.dd-log-best { display: block; margin-top: 2px; color: #17563c; font-size: .78rem; }
-.dd-box dd .dd-player-log { margin-top: 7px; }
 .ability-list {
   display: grid;
   gap: 6px;
@@ -312,7 +292,7 @@
   .dd-roster { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 
-</style></head><body><header><div class="inner"><div class="brand">DECIMAL DRAFT <small>MATH FOOTBALL • VERSION 6.0.2 · FRANCHISE MODE</small></div><button class="headerbtn" id="reset">New season</button></div></header><main id="app"></main>
+</style></head><body><header><div class="inner"><div class="brand">DECIMAL DRAFT <small>MATH FOOTBALL • VERSION 6.0 · FRANCHISE MODE</small></div><button class="headerbtn" id="reset">New season</button></div></header><main id="app"></main>
 <script>
 'use strict';
 const app = document.getElementById('app');
@@ -905,39 +885,6 @@ function announceAbilities(unlocked) {
   return unlocked.length ? ` Unlocked ${unlocked.map(ability => ability.name).join(' and ')}!` : '';
 }
 
-const quantity = (count, singular, plural = singular + 's') => `${count} ${count === 1 ? singular : plural}`;
-
-const gameLogStats = [
-  { best: 'Most passing yards', rank: stats => stats.pass,
-    line: stats => `${stats.comp}/${stats.att} complete · ${quantity(stats.pass, 'pass yard')}` },
-  { best: 'Most rushing yards', rank: stats => stats.rush,
-    line: stats => `${quantity(stats.rushes, 'carry', 'carries')} · ${quantity(stats.rush, 'rush yard')}` },
-  { best: 'Most receiving yards', rank: stats => stats.recY,
-    line: stats => `${quantity(stats.rec, 'catch', 'catches')} · ${quantity(stats.recY, 'receiving yard')}` },
-  { best: 'Fewest points allowed', rank: stats => -stats.allowed,
-    line: stats => `${quantity(stats.sacks, 'sack')} · ${quantity(stats.ints + stats.recoveries, 'takeaway')} · ${quantity(stats.allowed, 'point')} allowed` }
-];
-
-function playerGameLog(history, position, open = false) {
-  if (!history.length) return '';
-  const view = gameLogStats[position];
-  const ranks = history.map(game => view.rank(game.stats));
-  const best = Math.max(...ranks);
-  const hasStandout = ranks.some(rank => rank < best);
-  return `<details class="dd-player-log" data-player-log="${position}"${open ? ' open' : ''}>
-    <summary>Game log<span class="sr-only"> for ${positions[position].player}</span></summary>
-    <ol role="list">${history.map((game, week) => {
-      const rating = game.roster?.[position];
-      const spent = game.upgrades?.[position];
-      return `<li><div class="dd-log-week"><strong>Week ${week + 1}</strong>
-        ${Number.isInteger(rating) ? `<span>Rated ${rating}</span>` : ''}</div>
-        <div class="dd-log-stat">${view.line(game.stats)}</div>
-        ${Number.isInteger(spent) ? `<div class="dd-log-points">${quantity(spent, 'draft point')} invested</div>` : ''}
-        ${hasStandout && ranks[week] === best ? `<strong class="dd-log-best">${view.best}</strong>` : ''}</li>`;
-    }).join('')}</ol>
-  </details>`;
-}
-
 function renderDraft() {
   const team = teamFor();
   const opponent = foes[state.round];
@@ -945,8 +892,6 @@ function renderDraft() {
   const previousRoster = state.history.at(-1)?.roster || [60, 60, 60, 60];
   const newThisWeek = newAbilities(previousRoster, state.roster).map(ability => ability.id);
   const canSpend = state.bank > 0 && state.roster.some(rating => rating < 99);
-  const openLogs = new Set(Array.from(app.querySelectorAll('.dd-draft [data-player-log][open]'),
-    log => Number(log.dataset.playerLog)));
   app.innerHTML = `<section class="dd-draft" aria-labelledby="draft-title">
     <div class="dd-hero">
       <div><div class="dd-kicker">${roundNames[state.round]} · Round ${state.round + 1} of ${GAMES}</div>
@@ -972,7 +917,7 @@ function renderDraft() {
               ${state.bank < cost || added < 1 || upgradeCost(rating) < cost ? 'disabled' : ''}>
               ${rating === 99 && cost === 1 ? 'Max' : `${cost} pt${cost === 1 ? '' : 's'} · +${added}`}</button>`;
           }).join('')}
-        </div>${playerGameLog(state.history, index, openLogs.has(index))}</article>`;
+        </div></article>`;
     }).join('')}</div>
     <section class="dd-scout" aria-labelledby="scout-title">
       <div><div class="dd-kicker">Scouting report</div><h2 id="scout-title">${opponent.name}</h2><p>${opponent.scout}</p>
@@ -1053,32 +998,18 @@ function recommendedCall(p, roster, foe, strategy) {
   if(strategy==='run'&&run+5>=pass&&foe.runWall<.8)return 'inside';
   return 'short';
 }
-function selectBroadcastHighlights(segment, finalSegment, legacy) {
-  if (!segment.length) return [];
-  const ids = new Set();
-  // Show the coached play and a turning point from the same segment.
-  if (segment[0].call) ids.add(segment[0].id);
-  const value = play => playValue(play) + (!legacy && play.abilities?.length ? 6 : 0);
-  const best = [...segment].sort((a, b) => value(b) - value(a) || b.id - a.id)[0];
-  ids.add(best.id);
-  if (finalSegment && ids.size < 2) ids.add(segment.at(-1).id);
-  return [...ids].sort((a, b) => a - b);
-}
-
 function gameSegment(seed, choices, from, textMode, legacy = false) {
   const sim = simulate(state.roster, foes[state.round], state.strategy, seed, choices, legacy ? v5Rules : {});
-  const clips = selectBroadcastHighlights(sim.events.slice(from), !sim.pending, legacy);
-  return {...sim, choices, from, legacy, clips, index:0, textMode};
-}
-
-function broadcastSummary(events, legacy) {
-  // Every coached snap starts a new segment, including in games saved before this update.
-  const starts = [0, ...events.filter(play => play.call).map(play => play.id)];
-  const highlightCount = starts.reduce((count, start, index) => {
-    const end = starts[index + 1] ?? events.length;
-    return count + selectBroadcastHighlights(events.slice(start, end), index === starts.length - 1, legacy).length;
-  }, 0);
-  return {playCount:events.length, highlightCount};
+  const segment=sim.events.slice(from), ids=new Set();
+  if(segment.length){
+    // Show the actual chosen play and one later turning point; the score never reveals future snaps.
+    if(segment[0].call)ids.add(segment[0].id);
+    const value = play => playValue(play) + (!legacy && play.abilities?.length ? 6 : 0);
+    const best = [...segment].sort((a,b) => value(b) - value(a) || b.id - a.id)[0];
+    if(best)ids.add(best.id);
+    if(!sim.pending&&ids.size<2)ids.add(segment.at(-1).id);
+  }
+  return {...sim,choices,from,legacy,clips:[...ids].sort((a,b)=>a-b),index:0,textMode};
 }
 function beginGame() {
   const seed = Math.floor(Math.random() * 0x100000000);
@@ -1141,9 +1072,7 @@ function renderCoach() {
     ${scoreboard(team,opponent,play.score,playClock(play))}
     ${venueBanner(venue)}
     <div class="dd-context"><strong>${playSituation(play,team,opponent)}</strong><span>${play.ours ? 'Your offense' : 'Your defense'}</span></div>
-    <p>${callCount === 0
-      ? 'Each team gets three drives, plus overtime if there’s a tie. You’ll make four calls and watch the highlights. The other plays happen automatically.'
-      : prompt.text}</p>
+    <p>${prompt.text}</p>
     <div class="coach-grid">${prompt.keys.map(key => `<button class="coach-card" data-call="${key}">${coachDiagram(key)}
       <strong>${playCalls[key].name}</strong><span>${playCalls[key].desc}</span>
       <small>${playCalls[key].risk} risk${rec === key ? ' · Coach recommendation' : ''}</small></button>`).join('')}</div>
@@ -1199,16 +1128,17 @@ function playClock(play) {
   return play.overtime ? `Overtime ${play.overtime}` : `Drive ${play.drive + 1} of 6`;
 }
 
-function boxScore(stats, title, description = '', history = []) {
+function boxScore(stats, title) {
+  const quantity = (count, name) => `${count} ${name}${count === 1 ? '' : 's'}`;
   const completion = stats.att ? ` (${Math.round(stats.comp / stats.att * 100)}%)` : '';
   const rows = [
-    `${stats.comp}/${stats.att} complete${completion} · ${quantity(stats.pass, 'pass yard')} · ${quantity(stats.ptd, 'TD')} · ${quantity(stats.qbInts, 'pass intercepted', 'passes intercepted')}`,
-    `${quantity(stats.rushes, 'carry', 'carries')} · ${quantity(stats.rush, 'rush yard')} · ${quantity(stats.rtd, 'rush TD')} · ${quantity(stats.rbRec, 'catch', 'catches')} for ${quantity(stats.rbRecY, 'yard')} · ${quantity(stats.rbRecTD, 'rec. TD')}`,
-    `${quantity(stats.rec, 'catch', 'catches')} on ${quantity(stats.targets, 'target')} · ${quantity(stats.recY, 'rec. yard')} · ${quantity(stats.yac, 'yard')} after catch · ${quantity(stats.recTD, 'TD')}`,
-    `${quantity(stats.sacks, 'sack')} · ${quantity(stats.ints, 'interception')} · ${quantity(stats.recoveries, 'recovered fumble')} · ${quantity(stats.stops, 'fourth-down stop')} · ${quantity(stats.allowed, 'point')} allowed`
+    `${stats.comp}/${stats.att} complete${completion} · ${stats.pass} pass yards · ${stats.ptd} TD · ${stats.qbInts} intercepted`,
+    `${stats.rushes} carries · ${stats.rush} rush yards · ${stats.rtd} rush TD · ${stats.rbRec} catches for ${stats.rbRecY} yards · ${stats.rbRecTD} rec. TD`,
+    `${stats.rec}/${stats.targets} catches · ${stats.recY} rec. yards · ${stats.yac} after catch · ${stats.recTD} TD`,
+    `${quantity(stats.sacks, 'sack')} · ${quantity(stats.ints, 'interception')} · ${stats.recoveries} recovered fumbles · ${quantity(stats.stops, 'fourth-down stop')} · ${stats.allowed} points allowed`
   ];
-  return `<div class="dd-box"><h3>${title}</h3>${description ? `<p class="dd-box-note">${description}</p>` : ''}<dl>${rows.map((row, index) => `
-    <div><dt><span aria-hidden="true">${positions[index].short}</span> ${positions[index].player}</dt><dd>${row}${playerGameLog(history, index)}</dd></div>`).join('')}</dl></div>`;
+  return `<div class="dd-box"><h3>${title}</h3><dl>${rows.map((row, index) => `
+    <div><dt><span aria-hidden="true">${positions[index].short}</span> ${positions[index].player}</dt><dd>${row}</dd></div>`).join('')}</dl></div>`;
 }
 
 function finishGame() {
@@ -1221,7 +1151,7 @@ function finishGame() {
   const comeback = us > them ? Math.max(0, ...events.map(play => play.scoreAfter[1] - play.scoreAfter[0])) : 0;
   const result = { us, them, points:state.roundPts, opponent:foes[state.round].name,
     stats, award, highlights, best, comeback, calls:Object.values(state.game.choices),
-    upgrades:[...state.roundUpgrades], roster:[...state.roster], broadcast:broadcastSummary(events, state.game.legacy) };
+    upgrades:[...state.roundUpgrades], roster:[...state.roster] };
   result.gazette = gazetteStory(result, state.history, state.round, teamFor(), events, state.game.seed);
   state.history.push(result);
   delete state.game;
@@ -1345,9 +1275,6 @@ function renderResult() {
     .reduce((highest, item) => item.spent > highest.spent ? item : highest) : null;
   const invested = lead ? `<p class="dd-math-link"><strong>From math to the field</strong>
     ${lead.spent} of your draft points went to ${lead.position.player}. Rating for this game: ${result.roster[lead.index]}.</p>` : '';
-  const coverage = result.broadcast;
-  const statsNote = `Stats include every play, even ones you didn’t see.${coverage
-    ? ` <strong>${coverage.highlightCount} of ${coverage.playCount} simulated plays were selected as highlights.</strong>` : ''}`;
   app.innerHTML = `<section class="dd-recap">
     ${renderGazette(result, result.gazette || gazetteStory(result, state.history.slice(0,-1), state.round,
       team, result.highlights), team, opponent, last, win)}
@@ -1360,7 +1287,7 @@ function renderResult() {
     <p class="dd-math-link"><strong>Coach’s calls:</strong> ${result.calls.map(key=>playCalls[key].name).join(' · ')}</p>
     <div class="dd-recap-actions"><button class="primary" id="continue">${last ? 'View season report' : 'Next math round'}</button>
     <span>Season record <strong>${recordText(state.history)}</strong></span></div>
-    ${boxScore(result.stats, 'Game box score', statsNote)}${seasonPanel(state.history)}
+    ${boxScore(result.stats, 'Game box score')}${seasonPanel(state.history)}
   </section>`;
   const replay = app.querySelector('#replay');
   if (replay) replay.onclick = () => showReplay(featured, state.round);
@@ -1417,7 +1344,7 @@ function renderComplete() {
       <p>Fewest points allowed <strong>${lowest}</strong>${comeback ? ` · Biggest comeback <strong>${comeback} points</strong>` : ''}</p>
       ${best ? `<p>Longest play <strong>${best.play.gain} yards</strong> · ${playTitle(best.play, team, foes[best.index])}</p>
       <button class="secondary" id="season-replay">Replay longest play</button>` : ''}
-      ${boxScore(seasonStats, 'Season totals', '', history)}
+      ${boxScore(seasonStats, 'Season totals')}
     </section>
     ${seasonAwards(history)}<button class="primary" id="again">Start another season</button>
   </section>`;
